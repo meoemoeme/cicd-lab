@@ -1,4 +1,4 @@
-```
+
 name: Deploy
 
 on:
@@ -74,4 +74,3 @@ jobs:
           printf '| 태그 | `%s` |\n' "$IMAGE_TAG" >> "$GITHUB_STEP_SUMMARY"
           printf '| 전환 | %s |\n' "$SWITCH" >> "$GITHUB_STEP_SUMMARY"
           printf '| 결과 | %s |\n' "$RESULT" >> "$GITHUB_STEP_SUMMARY"
-```
