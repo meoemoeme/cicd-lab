@@ -3,9 +3,8 @@ const os = require("node:os");
 
 const VERSION = process.env.APP_VERSION ?? "dev";
 
-// 커밋
 function message() {
-  return `hello ${VERSION} ${os.hostname()}`;
+  return `cicd-lab ${VERSION} ${os.hostname()}`;
 }
 
 if (require.main === module) {
